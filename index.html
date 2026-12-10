@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- viewport-fit=cover: çentiğin altına kadar boya, içeriği env(safe-area-inset-*) ile içeri al.
+         Yakınlaştırmayı kapatmıyoruz (erişilebilirlik); input zoom'unu 16px yazıyla çözdük. -->
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <meta name="theme-color" content="#f6f5f1" />
+    <meta name="description" content="Haftalık diyet planı ve market stok takibi" />
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="icon" href="./logo.svg" sizes="any" type="image/svg+xml" />
+    <!-- iOS ana ekran simgesi ve tam ekran açılış -->
+    <link rel="apple-touch-icon" href="./apple-touch-icon-180x180.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Diyet" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>Diyet ve Stok</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

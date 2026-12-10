@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+
+/* Sade bir palet: kırık beyaz zemin, koyu gri metin, tek vurgu rengi (zeytin yeşili),
+   yetmeyen stok için tek bir kırmızı. Gradyan, gölge yığını ya da mor yok. */
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --color-zemin: #f6f5f1;
+  --color-kart: #ffffff;
+  --color-cizgi: #e4e2db;
+  --color-metin: #1f1e1b;
+  --color-soluk: #6f6c64;
+  --color-vurgu: #3f6b3a;
+  --color-vurgu-koyu: #31552d;
+  --color-uyari: #b3261e;
+}
+
+/* Tarayıcının varsayılan seçim, imleç ve odak halkasını da paletten boya. */
+::selection {
+  background: color-mix(in srgb, var(--color-vurgu) 22%, transparent);
+}
+input,
+textarea {
+  caret-color: var(--color-vurgu);
+}
+:focus-visible {
+  outline: 2px solid var(--color-vurgu);
+  outline-offset: 2px;
+}
+input:focus-visible,
+textarea:focus-visible {
+  outline-offset: 0;
+}
+html {
+  color-scheme: light;
+  background: var(--color-zemin);
+  color: var(--color-metin);
+  -webkit-tap-highlight-color: transparent; /* dokununca çıkan gri/mavi flaşı kapat */
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none; /* sayfanın tamamen esneyip "yenile"ye çekilmesini engelle */
+}
+
+/* iOS, 16px'ten küçük yazılı bir alana odaklanınca sayfayı yakınlaştırır. */
+input,
+textarea,
+select {
+  font-size: 16px;
+}
+
+/* Kontroller: anında tepki ver, uzun basınca metin seçilmesin. */
+button,
+a,
+[role='button'] {
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
